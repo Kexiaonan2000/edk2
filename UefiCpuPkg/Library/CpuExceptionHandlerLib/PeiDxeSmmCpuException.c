@@ -134,7 +134,7 @@ CommonExceptionHandlerWorker (
       (ExternalInterruptHandler[ExceptionType] != NULL))
   {
     (ExternalInterruptHandler[ExceptionType])(ExceptionType, SystemContext);
-  } else if (ExceptionType < CPU_EXCEPTION_NUM) {
+  } else if (ExceptionType < CPU_INTERRUPT_NUM) {
     //
     // Get Spinlock to display CPU information
     //
