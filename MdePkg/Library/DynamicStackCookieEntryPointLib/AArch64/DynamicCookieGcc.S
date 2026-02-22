@@ -5,7 +5,7 @@
 #
 # Module Name:
 #
-#   DynamicCookie.S
+#   DynamicCookieGcc.S
 #
 # Abstract:
 #
