@@ -64,6 +64,7 @@
       MbedTlsLib|CryptoPkg/Library/MbedTlsLib/MbedTlsLib.inf
   }
 !endif
+  CryptoPkg/Test/Mock/Library/GoogleTest/MockBaseCryptLib/MockBaseCryptLib.inf
 
 [BuildOptions]
   *_*_*_CC_FLAGS = -D DISABLE_NEW_DEPRECATED_INTERFACES
